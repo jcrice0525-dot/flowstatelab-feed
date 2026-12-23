@@ -1,0 +1,5 @@
+{
+  "note": "round12-log permalink ID -> real LinkedIn activity ID (verified against the live posts). The Figure entry's activity_url in the log is wrong: it is the Elon Davos post.",
+  "7541206890391736320": "7541206891658502144",
+  "7541282863845986304": "7541282864617656320"
+}

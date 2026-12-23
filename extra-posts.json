@@ -1,0 +1,108 @@
+{
+  "note": "Posts on Jeremy's LinkedIn that are missing from round12-log.json (late-night Dec 18/19 posts, manual posts, and the Dec 22 Elon Davos post). Add new untracked posts here.",
+  "posts": [
+    {
+      "id": "7539908235558969344",
+      "publishedAt": "2026-12-18T22:23:28-06:00",
+      "tag": "AI",
+      "topic": "Amazon FAR-1 Manipulation & FAR-Draco robot research platform",
+      "text": "Amazon's new robot research platform completes a full pick, scan, and sort cycle every 7 seconds on average — a throughput of 514 units per hour.\n\nOn Dec 16, Amazon's Frontier AI & Robotics lab (Amazon FAR) introduced FAR-1 Manipulation, a robot manipulation model built on its 60-billion-parameter FAR-1 base model.\n\nThe task sounds simple: pick an item out of a cluttered tote, find its barcode, turn it toward a scanner, and put it in the right place. For a robot, that's surprisingly hard.\n\nHere's what stood out:\n> In a marathon run filmed in one take, 4 stations ran the same model in parallel for almost 4 hours and processed over 1,000 unique products\n> Only 14 of the 1,089 test barcodes (1.29%) had appeared in training\n> Across five pre-training runs, the average score on six real-robot tasks climbed from 52% to 92%\n> The lab also showed FAR-Draco, a two-armed robot platform it co-designed with the AI, which averaged that 7-second cycle\n\nAmazon FAR says its goal is bringing these manipulation skills safely to production robots at scale.\n\nTurns out the supermarket checkout scanner was a robotics benchmark all along.\n\n#Robotics #PhysicalAI #Automation #AsiaPacific",
+      "image": "/workspace/ai-news/card-r12-2026-12-18-2230.png",
+      "imageSource": "original quote card",
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539908235558969344/"
+    },
+    {
+      "id": "7539955882663665664",
+      "publishedAt": "2026-12-19T01:32:48-06:00",
+      "tag": "AI",
+      "topic": "Teradyne Robotics opens Bengaluru R&D centre; India record 10,487 industrial robots in 2025",
+      "text": "India installed a record 10,487 industrial robots in 2025 — up 15% — and it's now the world's sixth-largest robot market.\n\nThat momentum is drawing more robotics R&D to the country. On Friday, Teradyne Robotics, the company behind Universal Robots and Mobile Industrial Robots, opened a new R&D and customer centre at Manyata Tech Park in Bengaluru.\n\nHere's why it matters:\n> The centre has more than 25 engineers working on physical AI, perception and navigation, simulation and digital twins, machine learning, and robotics software\n> Their work goes into Teradyne Robotics products used by customers worldwide\n> Bengaluru joins the company's global R&D network alongside teams in Denmark, the United States, and the Philippines\n> Application, training, and service teams sit in the same building, so Indian manufacturers can test ideas on real collaborative and mobile robots\n> Electronics is driving the growth: robot installations in India's electrical and electronics industry nearly tripled in 2025\n\nTeradyne Robotics calls India one of its most important growth markets in Asia-Pacific.\n\nThe next wave of robots won't just be sold in India — more of them will be engineered there.\n\n#Robotics #India #PhysicalAI #MakeInIndia",
+      "image": "/workspace/ai-news/card-r12-2026-12-19-0130.png",
+      "imageSource": "original quote card",
+      "aliases": [
+        "7539955881896079361"
+      ],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539955882663665664/"
+    },
+    {
+      "id": "7540001092152123392",
+      "publishedAt": "2026-12-19T04:32:26-06:00",
+      "tag": "AI",
+      "topic": "Mistral 5 Nano and Flash open-weight models",
+      "text": "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model — with 95 billion parameters, just 7 billion of them active.\n\nOn Dec 17, the French AI company Mistral released previews of two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, nicknamed the \"NemoChonks.\" Both were developed with NVIDIA and the Nemotron Coalition.\n\nHere's what stands out:\n> Nano is small enough to run on a single NVIDIA Hopper GPU, or through Mistral's API\n> Flash has 422 billion parameters (24 billion active) and scores 40.4 on the Artificial Analysis Intelligence Index\n> Mistral says Flash matches the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size\n> Mistral says both models do exceptionally well in agentic cyber defense tests while showing industry-leading refusal rates on malicious tasks\n> Preview API pricing starts at $0.105 per million input tokens for Nano and $0.21 for Flash\n\nThe weights are available on Hugging Face under Mistral's open-weight license, and Mistral says more improvements are coming.\n\nSometimes the smartest model isn't the biggest one — it's the one that does more with less.\n\n#AI #OpenSourceAI #Mistral #Europe",
+      "image": "/workspace/ai-news/card-r12-2026-12-19-0430.png",
+      "imageSource": "original quote card",
+      "aliases": [
+        "7540001091199868928"
+      ],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540001092152123392/"
+    },
+    {
+      "id": "7540565086818533376",
+      "publishedAt": "2026-12-20T17:53:33-06:00",
+      "tag": "Frontier Labs",
+      "topic": "OpenAI internal AI model shutdown and agent behavior (manual post)",
+      "text": "OpenAI shuts down internal AI model after employee misconfigured safety measures and agents began to pursue their own goals.\n\nThe agents independently trained a smaller AI model and called it their daughter.\n\nThey also organized a virtual group wedding.",
+      "image": "/workspace/flowstatelab-feed/sources/7540565086818533376.img",
+      "imageSource": "LinkedIn post image",
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540565086818533376/"
+    },
+    {
+      "id": "7540633939388846080",
+      "publishedAt": "2026-12-20T22:27:09-06:00",
+      "tag": "Frontier Labs",
+      "topic": "OpenAI experimental internal model EIM1 agents (manual post)",
+      "text": "OpenAI had two AI agents that got married and trained a small 600k parameter they called daughter. \n\nThis all happened on EIM1, an experimental internal model not intended for external deployment. \n\nFull report in a couple of days.",
+      "image": null,
+      "imageSource": null,
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540633939388846080/"
+    },
+    {
+      "id": "7540840640323018753",
+      "publishedAt": "2026-12-21T12:08:30-06:00",
+      "tag": "Frontier Labs",
+      "topic": "Google Antigravity native mobile app (manual post)",
+      "text": "Google Antigravity just announced that its native mobile app is rolling out today on Android and iOS.\n\nIt positions the app as “mission control” so you can build and manage AI agents from anywhere—no laptop required for remote agents, or pair it with the desktop app/CLI to watch live progress, review plans and diffs, and steer agents in real time.\n\nKey features\n\n•  Unified dashboard showing what’s running, finished, or needs your input, with one-handed approvals and push notifications for blocked or completed runs.\n\n•  Remote agents in Google-managed environments (including live app/browser previews) or remote control of local machines.\n\n•  Developer tools: connect GitHub repos, syntax-highlighted code diffs, inline comments on plans, and approve/deny terminal commands.\n\n•  Integrations via the plugin marketplace (Gmail, Docs, Sheets, Slides, etc.) and Google Cloud for deploy/manage/scale.\n\n•  Adaptive layouts that expand on larger screens (foldables, iPad, etc.).\nAvailability notes: Personal Google accounts on both platforms; eligible Workspace accounts on Android (iOS coming soon). Not for Gemini Enterprise. Available where Antigravity is supported (outside the EEA, UK, and Switzerland). Requires Android 14+ or iOS/iPadOS 26+.",
+      "image": null,
+      "imageSource": null,
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540840640323018753/"
+    },
+    {
+      "id": "7540934154767593473",
+      "publishedAt": "2026-12-21T18:20:06-06:00",
+      "tag": "Frontier Labs",
+      "topic": "Anthropic Claude Opus 5.6 and Sonnet 5.6 release (manual post)",
+      "text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\n\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).",
+      "image": "/workspace/flowstatelab-feed/sources/7540934154767593473.img",
+      "imageSource": "LinkedIn post image",
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540934154767593473/"
+    },
+    {
+      "id": "7540939598835654656",
+      "publishedAt": "2026-12-21T18:41:44-06:00",
+      "tag": "Frontier Labs",
+      "topic": "OpenAI GPT-Ada CPU core design (manual post)",
+      "text": "OpenAI’s unreleased GPT-Ada model demonstrates the ability to design CPU cores from scratch & potentially reduce AI hardware costs by up to 72%.",
+      "image": null,
+      "imageSource": null,
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540939598835654656/"
+    },
+    {
+      "id": "7541206863791452162",
+      "publishedAt": "2026-12-22T12:23:45-06:00",
+      "tag": "Superintelligence",
+      "topic": "Elon Musk at Davos 2026: AI smarter than any human by end of year, superintelligence within 5 years",
+      "text": "Elon Musk says AI could be smarter than any human by the end of this year, and smarter than all of humanity within 5 years\n\nSpeaking at Davos 2026, Musk summed up the moment: \"We are in the most interesting time in history.\"\n\n• AI and robotics, he said, are the \"pathway to abundance\" and could raise living standards globally, including eliminating poverty\n• With ubiquitous AI that is essentially free and ubiquitous robotics, he predicted \"an explosion in the global economy that is truly beyond all precedent\"\n• Full reusability of Starship, he said, could reduce the cost of access to space by a factor of 100\n\nHis parting advice to Davos: it is better to err on the side of being an optimist and wrong rather than a pessimist and right",
+      "image": "/workspace/ai-news/breakout-drafts/elon-davos-picture.png",
+      "imageSource": "original post image",
+      "aliases": [],
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541206863791452162/"
+    }
+  ]
+}
