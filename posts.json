@@ -1,8 +1,140 @@
 {
-  "generatedAt": "2026-12-22T18:38:45-06:00",
+  "generatedAt": "2026-12-26T22:34:15-06:00",
   "maxAgeDays": 7,
-  "count": 29,
+  "count": 24,
   "posts": [
+    {
+      "id": "7542730781622706176",
+      "publishedAt": "2026-12-26T17:20:00-06:00",
+      "tag": "AI",
+      "topic": "DiscoverPhysics benchmark: 16 LLMs vs 22 simulated universes with alien physics (Claude Fable 5 & Opus 5.5 pass nearly 3/4; Opus 4.7 half, 26% first try; GPT-5.5 8 of 22) — Flatiron/NYU/Princeton, NeurIPS 2026",
+      "headline": "Researchers built 22 fake universes with alien laws of physics — and the best AI models cracked nearly 3 out of 4 of them.",
+      "excerpt": "A Flatiron Institute, NYU and Princeton team created DiscoverPhysics, a benchmark that drops 16 AI models into simulated worlds with unfamiliar physics and makes them discover the hidden…",
+      "thumbnail": "thumbnails/2026-12-26-7542730781622706176.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7542730781622706176/"
+    },
+    {
+      "id": "7542654784831582208",
+      "publishedAt": "2026-12-26T12:18:06-06:00",
+      "tag": "Frontier Labs",
+      "topic": "Epoch AI largest operational AI data centers ranking (xAI/SpaceXAI Colossus 2 #1 at ~1,246 MW & ~1.475M H100e; Anthropic-Amazon New Carlisle 1,037 MW; Meta Prometheus 833 MW; OpenAI Stargate Abilene 824 MW)",
+      "headline": "Two AI campuses just crossed 1 gigawatt of live IT power — and xAI's Colossus 2 is #1 in the world at 1,246 MW",
+      "excerpt": "Epoch AI's December 22, 2026 data center ranking shows frontier AI infrastructure officially entering the gigawatt era. For scale, the entire city of San Diego averages about 800 MW of…",
+      "thumbnail": "thumbnails/2026-12-26-7542654784831582208.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542654784831582208/"
+    },
+    {
+      "id": "7542594456026427392",
+      "publishedAt": "2026-12-26T08:18:38-06:00",
+      "tag": "AI",
+      "topic": "BenchLM BenchAlign v6.0 AI capability & pricing trends (14x/yr fixed-capability price drop, +38 pts/yr 2026 frontier pace, 3.7 mo open-weight lag)",
+      "headline": "The price of AI intelligence is collapsing 14x every single year — while frontier capability accelerated to +38 points in 2026",
+      "excerpt": "BenchLM just published its December 26, 2026 BenchAlign v6.0 snapshot across 1,237 tracked models, 173 independent evaluation protocols, and three years of live API pricing. Even as…",
+      "thumbnail": "thumbnails/2026-12-26-7542594456026427392.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542594456026427392/"
+    },
+    {
+      "id": "7542368069994676224",
+      "publishedAt": "2026-12-25T17:18:47-06:00",
+      "tag": "AI",
+      "topic": "RSIBench recursive self-improvement harness benchmark (all 7 frontier models post positive held-out lift, +3.75 pp mean, Claude Opus 5 +8.33 pp, execution-module edits +8.14 pp vs +1.87 pp prompt-only, arXiv:2612.41450)",
+      "headline": "7 frontier AI models just rewrote their own code harnesses — and every single one beat itself on unseen tasks with frozen weights",
+      "excerpt": "Researchers from UBC, Vector Institute, Waterloo, Carnegie Mellon, and Google just released RSIBench, testing whether agents can recursively improve their own open-source Pi scaffolding…",
+      "thumbnail": "thumbnails/2026-12-25-7542368069994676224.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7542368069994676224/"
+    },
+    {
+      "id": "7542293944194289664",
+      "publishedAt": "2026-12-25T12:24:17-06:00",
+      "tag": "Quantum",
+      "topic": "Quantum Computing (IBM Silicon Spin Qubit Team at HRL Laboratories: 3 QEC codes on 1 silicon chip & sub-ppm 8.7e-7 repetition code, arXiv:2612.31343)",
+      "headline": "Less than 1 error per million rounds — and 3 different quantum error-correction codes running on a single silicon chip",
+      "excerpt": "Most quantum processors are hard-wired for one error-correction code. In a new preprint, the IBM Silicon Spin Qubit Team at HRL Laboratories used a 54-dot silicon chip (up to 18…",
+      "thumbnail": "thumbnails/2026-12-25-7542293944194289664.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542293944194289664/"
+    },
+    {
+      "id": "7542232720316395520",
+      "publishedAt": "2026-12-25T08:21:57-06:00",
+      "tag": "AI",
+      "topic": "MBZUAI Looped Weight-Space Programming (LLM-written 928–19,936-weight transformers hit 100% on 9 reasoning benchmarks with zero training, arXiv:2612.41432)",
+      "headline": "A 928-weight transformer hand-written by an AI just hit 100% on 9 reasoning benchmarks — with zero training",
+      "excerpt": "Researchers at MBZUAI skipped gradient descent entirely in a new paper called Looped Weight-Space Programming. Instead of training a small model, they asked Claude Opus 5.5 to write one…",
+      "thumbnail": "thumbnails/2026-12-25-7542232720316395520.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542232720316395520/"
+    },
+    {
+      "id": "7542006286045868032",
+      "publishedAt": "2026-12-24T17:21:00-06:00",
+      "tag": "Frontier Labs",
+      "topic": "xAI promotes 1.8T looped model to Grok 4.8 (in RL, beta post-Christmas) and starts training 3.6T looped model on Christmas Eve (~20 days, teacher & RL evaluator)",
+      "headline": "xAI just promoted a 1.8T looped model to Grok 4.8 — and kicked off training on a 3.6T looped model on Christmas Eve",
+      "excerpt": "In a Christmas Eve update, Elon Musk confirmed xAI is swapping out its 1.7T unlooped model for the 1.8T looped architecture after it far outperformed the unlooped run.",
+      "thumbnail": "thumbnails/2026-12-24-7542006286045868032.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542006286045868032/"
+    },
+    {
+      "id": "7541930222653284352",
+      "publishedAt": "2026-12-24T12:19:19-06:00",
+      "tag": "AI",
+      "topic": "Artificial Analysis x Hillclimb DeepRSI v1.1 48-hour autonomous ML research benchmark (Claude Opus 5.6 1,987 Elo at $150/task, GPT-6.3 Astra 1,794 Elo, all 11 models still gaining in final 12 hrs)",
+      "headline": "AI agents just ran 48-HOUR autonomous ML research marathons — and were STILL getting smarter in hour 48.",
+      "excerpt": "Today, Artificial Analysis and Hillclimb launched DeepRSI v1.1, a benchmark testing 11 frontier models on 13 active, real-world machine-learning research problems — from GPU speedups to…",
+      "thumbnail": "thumbnails/2026-12-24-7541930222653284352.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541930222653284352/"
+    },
+    {
+      "id": "7541871035617304576",
+      "publishedAt": "2026-12-24T08:23:20-06:00",
+      "tag": "Frontier Labs",
+      "topic": "NVIDIA Nemotron-Labs Dory2.0 4B looped language model (AIME25 74.8→94.6, SWE-bench Verified 47.1→65.5, 44% fewer output tokens at 4 loops)",
+      "headline": "A 4-billion-parameter AI model just beat a 35B rival on math — without adding a single parameter.",
+      "excerpt": "NVIDIA just open-sourced Dory2.0 4B, a \"looped\" language model that runs its shared 24-layer middle block 1 to 4 times per token to think deeper before answering. One checkpoint scales from…",
+      "thumbnail": "thumbnails/2026-12-24-7541871035617304576.webp",
+      "thumbnailSource": "generated quote-style card",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541871035617304576/"
+    },
+    {
+      "id": "7541644641042026496",
+      "publishedAt": "2026-12-23T17:24:00-06:00",
+      "tag": "Quantum",
+      "topic": "AI x Quantum Computing (Cornell University Neutral Atom Compiler Agent / NACA, arXiv:2612.37364)",
+      "headline": "An AI trained at Cornell just learned to choreograph individual atoms — beating a standard quantum compiler by 23% at 81 qubits.",
+      "excerpt": "Neutral-atom quantum computers hold single atoms in beams of light and shuttle them around to run gates, where every extra move adds error. Cornell physicists built the Neutral Atom…",
+      "thumbnail": "thumbnails/2026-12-23-7541644641042026496.webp",
+      "thumbnailSource": "generated quote-style card",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541644641042026496/"
+    },
+    {
+      "id": "7541569186548977665",
+      "publishedAt": "2026-12-23T12:24:00-06:00",
+      "tag": "AI",
+      "topic": "SIMON agentic self-improving humanoid motion synthesis as 50 Hz Python code (Stanford, UIUC & Amazon FAR, arXiv:2612.35514)",
+      "headline": "98.4% of 1,856 scenes solved — by a humanoid robot that was never trained to walk.",
+      "excerpt": "Researchers from Stanford, UIUC, and Amazon FAR just unveiled SIMON, a system where a frozen coding agent writes 50 Hz Python whole-body motion programs from scratch, tests them in physics…",
+      "thumbnail": "thumbnails/2026-12-23-7541569186548977665.webp",
+      "thumbnailSource": "generated quote-style card",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541569186548977665/"
+    },
+    {
+      "id": "7541509785427296257",
+      "publishedAt": "2026-12-23T08:28:13-06:00",
+      "tag": "Frontier Labs",
+      "topic": "SpaceX Starship Flight 16 historic first-ever double catch (both Super Heavy V3 Booster 23 at T+00:06:29 and Ship 43 at T+22:32:09 caught by Tower 2; 24 Starlink V3 satellites deployed)",
+      "headline": "Zero hardware discarded: SpaceX just caught BOTH halves of a 407-foot orbital rocket on the same mission",
+      "excerpt": "On Starship Flight 16, SpaceX achieved the first full recovery of an orbital launch system in spaceflight history. Both the Super Heavy V3 booster and the Starship upper stage returned to…",
+      "thumbnail": "thumbnails/2026-12-23-7541509785427296257.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541509785427296257/"
+    },
     {
       "id": "7541282864617656320",
       "publishedAt": "2026-12-22T17:25:42-06:00",
@@ -134,193 +266,6 @@
       "thumbnail": "thumbnails/2026-12-20-7540421114074693632.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540421114074693632/"
-    },
-    {
-      "id": "7540194981253144576",
-      "publishedAt": "2026-12-19T17:25:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "SpaceX / Orbital AI Infrastructure (Starship Flight 16 stacked for first-ever double catch; Booster 24 first tanking test at LC-39A)",
-      "headline": "SpaceX just stacked a 408-FOOT megarocket for its FIRST-EVER double catch — while a second Super Heavy booster fueled up on the other coast.",
-      "excerpt": "Today, SpaceX lifted Ship 43 onto Booster 23 at Starbase Pad 2 in South Texas ahead of Starship Flight 16 (now preparing for launch Monday, per Elon Musk) — at the same time Booster 24…",
-      "thumbnail": "thumbnails/2026-12-19-7540194981253144576.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540194981253144576/"
-    },
-    {
-      "id": "7540113620240633856",
-      "publishedAt": "2026-12-19T12:00:14-06:00",
-      "tag": "Frontier Labs",
-      "topic": "SpaceX (Falcon 9 30th booster flight launching 24 Amazon Leo satellites on mission LF-04)",
-      "headline": "SpaceX just flew the SAME rocket booster for the 30TH TIME — to launch 24 satellites for its own biggest broadband rival.",
-      "excerpt": "Early this morning from Cape Canaveral, Falcon 9 lifted off on mission LF-04, carrying 24 broadband satellites for Amazon Leo (formerly Project Kuiper), the planned 7,000+ satellite network…",
-      "thumbnail": "thumbnails/2026-12-19-7540113620240633856.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540113620240633856/"
-    },
-    {
-      "id": "7540053116948303872",
-      "publishedAt": "2026-12-19T08:01:00-06:00",
-      "tag": "AI",
-      "topic": "AI x Scientific Discovery (MIT Lean-verified protein-to-music framework generating 256,000 novel proteins)",
-      "headline": "MIT researchers just invented 256,000 brand-new proteins by translating them into music — and mathematically proved the translation works both ways.",
-      "excerpt": "Today, MIT professor Markus Buehler shared a new AI-driven framework that bridges two worlds that look nothing alike: amino acid chains and four-part musical scores.",
-      "thumbnail": "thumbnails/2026-12-19-7540053116948303872.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540053116948303872/"
-    },
-    {
-      "id": "7540001092152123392",
-      "publishedAt": "2026-12-19T04:33:22-06:00",
-      "tag": "AI",
-      "topic": "Mistral 5 Nano and Flash open-weight models",
-      "headline": "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model — with 95 billion parameters, just 7 billion of them active.",
-      "excerpt": "On Dec 17, the French AI company Mistral released previews of two new open-weight models, Mistral 5 Nano and Mistral 5 Flash, nicknamed the \"NemoChonks.\" Both were developed with NVIDIA and…",
-      "thumbnail": "thumbnails/2026-12-19-7540001092152123392.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540001092152123392/"
-    },
-    {
-      "id": "7539955882663665664",
-      "publishedAt": "2026-12-19T01:34:34-06:00",
-      "tag": "AI",
-      "topic": "Teradyne Robotics opens Bengaluru R&D centre; India record 10,487 industrial robots in 2025",
-      "headline": "India installed a record 10,487 industrial robots in 2025 — up 15% — and it's now the world's sixth-largest robot market.",
-      "excerpt": "That momentum is drawing more robotics R&D to the country. On Friday, Teradyne Robotics, the company behind Universal Robots and Mobile Industrial Robots, opened a new R&D and customer…",
-      "thumbnail": "thumbnails/2026-12-19-7539955882663665664.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539955882663665664/"
-    },
-    {
-      "id": "7539908235558969344",
-      "publishedAt": "2026-12-18T22:25:00-06:00",
-      "tag": "AI",
-      "topic": "Amazon FAR-1 Manipulation & FAR-Draco robot research platform",
-      "headline": "Amazon's new robot research platform completes a full pick, scan, and sort cycle every 7 seconds on average — a throughput of 514 units per hour.",
-      "excerpt": "On Dec 16, Amazon's Frontier AI & Robotics lab (Amazon FAR) introduced FAR-1 Manipulation, a robot manipulation model built on its 60-billion-parameter FAR-1 base model.",
-      "thumbnail": "thumbnails/2026-12-18-7539908235558969344.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539908235558969344/"
-    },
-    {
-      "id": "7539825197349044224",
-      "publishedAt": "2026-12-18T16:54:20-06:00",
-      "tag": "Quantum",
-      "topic": "Quantum Computing (Caltech 104-qubit particle collision simulation on IBM Quantum)",
-      "headline": "Physicists just simulated a high-energy particle collision on a quantum computer — and watched signs of a heavier new particle emerge from the impact.",
-      "excerpt": "Predicting what happens when subatomic particles smash together near light speed and turn kinetic energy into new matter is often too complex even for the world's largest classical…",
-      "thumbnail": "thumbnails/2026-12-18-7539825197349044224.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539825197349044224/"
-    },
-    {
-      "id": "7539751921503371265",
-      "publishedAt": "2026-12-18T12:03:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Grok Bot now works with Apple CarPlay",
-      "headline": "Your commute just became your most productive hour of the day.",
-      "excerpt": "Today, the official Grok Bot account announced that Grok Bot now works with Apple CarPlay. That puts your AI teammate right on the car's dashboard, ready to talk while you drive.",
-      "thumbnail": "thumbnails/2026-12-18-7539751921503371265.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539751921503371265/"
-    },
-    {
-      "id": "7539742434432557056",
-      "publishedAt": "2026-12-18T11:25:41-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Google Gemini Helium launch",
-      "headline": "What if an AI model could match top-tier intelligence — and use over 40% fewer output tokens to get there?",
-      "excerpt": "That's the pitch behind Gemini Helium, the new fast workhorse Google launched today. Built for high-volume workloads, coding, and parallel subagents, Helium is designed to run research…",
-      "thumbnail": "thumbnails/2026-12-18-7539742434432557056.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539742434432557056/"
-    },
-    {
-      "id": "7539741324128800768",
-      "publishedAt": "2026-12-18T11:20:44-06:00",
-      "tag": "AI",
-      "topic": "AI Hardware / Inference (Normal Computing Kelvin Racks & Callosum)",
-      "headline": "Moving data back and forth is what slows AI down and burns the power.",
-      "excerpt": "Normal Computing's answer? Stop moving it — run the token math right inside memory. Today, AI infrastructure firm Callosum announced it has reserved production capacity for Normal…",
-      "thumbnail": "thumbnails/2026-12-18-7539741324128800768.webp",
-      "thumbnailSource": "original quote card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539741324128800768/"
-    },
-    {
-      "id": "7539489465644531713",
-      "publishedAt": "2026-12-17T18:39:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Anthropic/Claude",
-      "headline": "Anthropic just opened up a catalog of AI-generated scientific leads in biology, and it's backing it with up to $100 million in research grants.",
-      "excerpt": "Per Anthropic (Dec 17), its molecular biology team worked with teams of Claude agents over the past two months to search publicly available genomics data, producing tens of thousands of…",
-      "thumbnail": "thumbnails/2026-12-17-7539489465644531713.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539489465644531713/"
-    },
-    {
-      "id": "7539411520141590528",
-      "publishedAt": "2026-12-17T13:29:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "OpenAI",
-      "headline": "ChatGPT now has its own spreadsheets, and your team can edit them together.",
-      "excerpt": "Per OpenAI's ChatGPT release notes (Dec 17), ChatGPT Sheets is rolling out in Space to eligible Pro, Business, Enterprise, and Plus accounts.",
-      "thumbnail": "thumbnails/2026-12-17-7539411520141590528.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539411520141590528/"
-    },
-    {
-      "id": "7539123038928322560",
-      "publishedAt": "2026-12-16T18:20:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Fresh AI topic (OpenAI slot)",
-      "headline": "Google just introduced Gemini Live Duplex 1, a voice model that can listen, see and talk at the same time.",
-      "excerpt": "Per Google DeepMind (Dec 16), it's launching alongside Gemini Live 1, the next generation of the real-time voice model behind Gemini Live. Both build on Gemini 4 Live, with warmer, more…",
-      "thumbnail": "thumbnails/2026-12-16-7539123038928322560.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7539123038928322560/"
-    },
-    {
-      "id": "7539092091424120833",
-      "publishedAt": "2026-12-16T16:20:00-06:00",
-      "tag": "AI",
-      "topic": "Fresh AI topic",
-      "headline": "Physical Intelligence just unveiled π1, its newest foundation model for robots.",
-      "excerpt": "Per Physical Intelligence (Dec 16), π1 is built with \"action-native\" pre-training: robot actions are treated as a first-class input alongside images, video and language, instead of bolting…",
-      "thumbnail": "thumbnails/2026-12-16-7539092091424120833.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539092091424120833/"
-    },
-    {
-      "id": "7539030775611166721",
-      "publishedAt": "2026-12-16T12:17:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Fresh AI topic (Superintelligence slot)",
-      "headline": "Google just launched Gemini Titanium, a dedicated AI model built for cyber defense.",
-      "excerpt": "Per Google (Dec 16), Titanium is its frontier cybersecurity model, designed as an end-to-end engine to find software vulnerabilities, check whether they're exploitable, and write patches to…",
-      "thumbnail": "thumbnails/2026-12-16-7539030775611166721.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7539030775611166721/"
-    },
-    {
-      "id": "7538973044699099139",
-      "publishedAt": "2026-12-16T08:30:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Google AI",
-      "headline": "Google's new Lyria 4 treats AI music less like a slot machine and more like a studio collaborator.",
-      "excerpt": "Per Google DeepMind (Dec 15), Lyria 4 is its newest music model, built to work alongside musicians from first idea to finished track.",
-      "thumbnail": "thumbnails/2026-12-16-7538973044699099139.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7538973044699099139/"
-    },
-    {
-      "id": "7538783581679230976",
-      "publishedAt": "2026-12-15T19:55:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Meta AI",
-      "headline": "Meta's Muse AI agent just landed on Windows.",
-      "excerpt": "Per The Verge (Dec 15), Meta is rolling out a full Windows desktop app for Muse, its personal AI agent, available now from the Microsoft Store.",
-      "thumbnail": "thumbnails/2026-12-15-7538783581679230976.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538783581679230976/"
     }
   ]
 }
