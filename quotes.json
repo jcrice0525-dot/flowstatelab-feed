@@ -1,159 +1,159 @@
 {
-  "asOf": "2026-12-26T22:38:00-06:00",
+  "asOf": "2026-12-28T17:07:19-06:00",
   "cryptoSource": "CoinGecko /coins/markets, top 10 by 24h trading volume",
   "stocksSource": "Yahoo Finance most-actives screener (top 10 US stocks by day volume); change vs previous close",
   "crypto": [
     {
       "symbol": "USDT",
       "name": "Tether",
-      "price": 0.999303,
-      "changePct": -0.01,
-      "volumeUsd": 20442993197
+      "price": 0.999242,
+      "changePct": -0.03,
+      "volumeUsd": 34576865743
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49184.0,
-      "changePct": 0.49,
-      "volumeUsd": 13291895106
+      "price": 48584.0,
+      "changePct": -1.66,
+      "volumeUsd": 22923359107
     },
     {
       "symbol": "USDC",
       "name": "USDC",
-      "price": 0.999699,
+      "price": 0.999705,
       "changePct": -0.0,
-      "volumeUsd": 5415244135
+      "volumeUsd": 11489634564
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1576.0,
-      "changePct": 1.18,
-      "volumeUsd": 4091828630
+      "price": 1556.8,
+      "changePct": -1.54,
+      "volumeUsd": 7266536982
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.82,
-      "changePct": 0.07,
-      "volumeUsd": 1000181271
+      "price": 59.45,
+      "changePct": -0.85,
+      "volumeUsd": 1609732884
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.80241,
-      "changePct": 0.03,
-      "volumeUsd": 528123685
+      "price": 0.767296,
+      "changePct": -3.43,
+      "volumeUsd": 1048414174
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
-      "price": 805.8,
-      "changePct": 1.28,
-      "volumeUsd": 286086885
+      "price": 803.3,
+      "changePct": 0.17,
+      "volumeUsd": 509711181
     },
     {
-      "symbol": "BNB",
-      "name": "BNB",
-      "price": 466.57,
-      "changePct": 1.37,
-      "volumeUsd": 264107206
+      "symbol": "USD1",
+      "name": "USD1",
+      "price": 0.999513,
+      "changePct": 0.04,
+      "volumeUsd": 471519934
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 69.25,
-      "changePct": 0.86,
-      "volumeUsd": 242107224
+      "price": 68.35,
+      "changePct": -1.63,
+      "volumeUsd": 470343271
     },
     {
       "symbol": "RLUSD",
       "name": "Ripple USD",
-      "price": 0.999993,
-      "changePct": 0.02,
-      "volumeUsd": 230760991
+      "price": 0.999848,
+      "changePct": -0.02,
+      "volumeUsd": 379094412
     }
   ],
   "stocks": [
     {
+      "symbol": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "price": 6.895,
+      "changePct": 13.13,
+      "volume": 143978862,
+      "marketState": "POST"
+    },
+    {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 141.83,
-      "changePct": 0.72,
-      "volume": 116821516,
-      "marketState": "CLOSED"
+      "price": 141.85,
+      "changePct": 0.01,
+      "volume": 139791083,
+      "marketState": "POST"
+    },
+    {
+      "symbol": "STLA",
+      "name": "Stellantis N.V.",
+      "price": 3.1,
+      "changePct": -3.73,
+      "volume": 104659704,
+      "marketState": "POST"
     },
     {
       "symbol": "ANT",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "price": 157.05,
-      "changePct": 2.71,
-      "volume": 104027107,
-      "marketState": "CLOSED"
-    },
-    {
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "price": 13.74,
-      "changePct": 8.62,
-      "volume": 61403398,
-      "marketState": "CLOSED"
-    },
-    {
-      "symbol": "USAR",
-      "name": "USA Rare Earth, Inc.",
-      "price": 6.095,
-      "changePct": 4.73,
-      "volume": 53229726,
-      "marketState": "CLOSED"
+      "name": "Anthropic, PBC",
+      "price": 154.16,
+      "changePct": -1.84,
+      "volume": 95445394,
+      "marketState": "POST"
     },
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
-      "price": 87.46,
-      "changePct": 0.17,
-      "volume": 51508155,
-      "marketState": "CLOSED"
-    },
-    {
-      "symbol": "SPCX",
-      "name": "Space Exploration Technologies Corp.",
-      "price": 155.15,
-      "changePct": 0.15,
-      "volume": 44347471,
-      "marketState": "CLOSED"
-    },
-    {
-      "symbol": "ONDS",
-      "name": "Ondas Inc.",
-      "price": 5.17,
-      "changePct": 10.0,
-      "volume": 40495148,
-      "marketState": "CLOSED"
+      "price": 87.7,
+      "changePct": 0.27,
+      "volume": 72615005,
+      "marketState": "POST"
     },
     {
       "symbol": "INTC",
       "name": "Intel Corporation",
-      "price": 57.07,
-      "changePct": -1.6,
-      "volume": 39582188,
-      "marketState": "CLOSED"
+      "price": 58.44,
+      "changePct": 2.4,
+      "volume": 70384115,
+      "marketState": "POST"
     },
     {
-      "symbol": "MSTR",
-      "name": "Strategy Inc",
-      "price": 65.9,
-      "changePct": 7.31,
-      "volume": 34265664,
-      "marketState": "CLOSED"
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "price": 13.97,
+      "changePct": 1.67,
+      "volume": 69063414,
+      "marketState": "POST"
     },
     {
       "symbol": "GRAB",
       "name": "Grab Holdings Limited",
-      "price": 2.75,
-      "changePct": 2.61,
-      "volume": 32835061,
-      "marketState": "CLOSED"
+      "price": 2.71,
+      "changePct": -1.45,
+      "volume": 63102510,
+      "marketState": "POST"
+    },
+    {
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "price": 154.47,
+      "changePct": -0.44,
+      "volume": 59243963,
+      "marketState": "POST"
+    },
+    {
+      "symbol": "ONDS",
+      "name": "Ondas Inc.",
+      "price": 4.94,
+      "changePct": -4.45,
+      "volume": 56188978,
+      "marketState": "POST"
     }
   ]
 }
