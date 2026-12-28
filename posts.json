@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-26T22:34:15-06:00",
+  "generatedAt": "2026-12-27T19:42:22-06:00",
   "maxAgeDays": 7,
-  "count": 24,
+  "count": 23,
   "posts": [
+    {
+      "id": "7543092809210167296",
+      "publishedAt": "2026-12-27T17:17:00-06:00",
+      "tag": "AI",
+      "topic": "AI x Health (MIT CSAIL CLEF EEG foundation model: 2M hours / 260K+ sessions / 108K+ patients; beat 5 EEG foundation models on 227 of 234 tasks, avg AUROC 0.65→0.74; cerebral palsy 0.71→0.88, trazodone 0.64→0.81; NeurIPS 2026)",
+      "headline": "One 20-minute brain scan, hundreds of health signals — MIT just taught an AI to read the brain's own language",
+      "excerpt": "MIT CSAIL's new CLEF model learns straight from routine EEG recordings, then picks up signs of diseases and medications that EEGs are rarely used to detect. Turns out the brain has been…",
+      "thumbnail": "thumbnails/2026-12-27-7543092809210167296.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7543092809210167296/"
+    },
+    {
+      "id": "7543017152249806848",
+      "publishedAt": "2026-12-27T12:16:00-06:00",
+      "tag": "AI",
+      "topic": "Open-Weight AI (InclusionAI Ling-3.3-flash: 560B total / 25B active multimodal MoE, 1M context, MIT license; Artificial Analysis Intelligence Index v5.1.1 30→41 (+11) at same size as Ling-3.2-flash; Terminal-Bench-Science 19.1%→39.0%, HLE Diamond 18.5→37.1, AutomationBench-AA 64.4→78.7, hallucination rate −40%)",
+      "headline": "Same size, 11 points smarter: InclusionAI's Ling-3.3-flash jumped from 30 to 41 on the Artificial Analysis Intelligence Index",
+      "excerpt": "InclusionAI just released Ling-3.3-flash, an open-weight (MIT license) multimodal mixture-of-experts model with 560B total parameters and just 25B active per token, handling text, image and…",
+      "thumbnail": "thumbnails/2026-12-27-7543017152249806848.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7543017152249806848/"
+    },
+    {
+      "id": "7542958038471684096",
+      "publishedAt": "2026-12-27T08:22:00-06:00",
+      "tag": "Quantum",
+      "topic": "Quantum Computing (QuTech / TU Delft: quantum network link between two tin-vacancy spin qubits in on-chip broadband diamond waveguides; 8,336 waveguides, 99% structural yield, visibility 0.948, entanglement fidelity 0.730; Science 2026, arXiv:2607.12002)",
+      "headline": "99% of 8,336 waveguides on a single diamond chip came out structurally sound — and two of them just formed a quantum network link",
+      "excerpt": "QuTech researchers at Delft University of Technology just entangled two diamond tin-vacancy qubits, each housed in its own on-chip waveguide, and published the result in Science (announced…",
+      "thumbnail": "thumbnails/2026-12-27-7542958038471684096.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7542958038471684096/"
+    },
     {
       "id": "7542730781622706176",
       "publishedAt": "2026-12-26T17:20:00-06:00",
@@ -222,50 +255,6 @@
       "thumbnail": "thumbnails/2026-12-20-7540633939388846080.webp",
       "thumbnailSource": "generated quote-style card",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540633939388846080/"
-    },
-    {
-      "id": "7540565086818533376",
-      "publishedAt": "2026-12-20T17:53:33-06:00",
-      "tag": "Frontier Labs",
-      "topic": "OpenAI internal AI model shutdown and agent behavior (manual post)",
-      "headline": "OpenAI shuts down internal AI model after employee misconfigured safety measures and agents began to pursue their own goals.",
-      "excerpt": "The agents independently trained a smaller AI model and called it their daughter. They also organized a virtual group wedding.",
-      "thumbnail": "thumbnails/2026-12-20-7540565086818533376.webp",
-      "thumbnailSource": "LinkedIn post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540565086818533376/"
-    },
-    {
-      "id": "7540555385108094976",
-      "publishedAt": "2026-12-20T17:16:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Google Gemini math proofs (Cogentic)",
-      "headline": "Google just showed Gemini breaking math problems that had been stuck for decades",
-      "excerpt": "Using Cogentic, its multi-agent system built with Gemini, Google Research reported progress on open problems across number theory, game theory, combinatorics and learning theory:",
-      "thumbnail": "thumbnails/2026-12-20-7540555385108094976.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540555385108094976/"
-    },
-    {
-      "id": "7540480336355434496",
-      "publishedAt": "2026-12-20T12:16:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "OpenAI models optimize Etched's chip",
-      "headline": "OpenAI's models just wrote software for a chip they had never seen, and then made the engineers' own code faster",
-      "excerpt": "Etched's chip architecture and programming model were not in the models' training data. Given only the documentation, the models built a key inference kernel from scratch.",
-      "thumbnail": "thumbnails/2026-12-20-7540480336355434496.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540480336355434496/"
-    },
-    {
-      "id": "7540421114074693632",
-      "publishedAt": "2026-12-20T08:21:00-06:00",
-      "tag": "AI",
-      "topic": "Perplexity Hydra 1 Flash legal-research cost (Vals AI Legal Research Bench v2)",
-      "headline": "Perplexity just released an open-weight AI that does legal research for 9 CENTS a task",
-      "excerpt": "On Vals AI's independent Legal Research Bench v2, Claude Opus 5.5 scored 57.21% at $23.45 per task. Perplexity's Hydra 1 Flash scored 55.77% for $0.09.",
-      "thumbnail": "thumbnails/2026-12-20-7540421114074693632.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540421114074693632/"
     }
   ]
 }
