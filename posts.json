@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-27T19:42:22-06:00",
+  "generatedAt": "2026-12-28T08:20:57-06:00",
   "maxAgeDays": 7,
   "count": 23,
   "posts": [
+    {
+      "id": "7543319803944632322",
+      "publishedAt": "2026-12-28T08:20:00-06:00",
+      "tag": "AI",
+      "topic": "Robotics (OpenMOSS ETA-RL-27B: robot-arm agent trained on simulation only, no human demos; 79.27% across 438 tasks; unseen VLABench 23.89% -> 76.00%; 436 RL steps; Apache 2.0)",
+      "headline": "A 27B robot brain learned to work robot arms with zero human demos — just practice in simulation.",
+      "excerpt": "OpenMOSS just open-sourced ETA-RL-27B, a multimodal agent that treats robot manipulation like a coding task: look, reason, call tools, verify. It was trained purely with verifiable…",
+      "thumbnail": "thumbnails/2026-12-28-7543319803944632322.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7543319803944632322/"
+    },
     {
       "id": "7543092809210167296",
       "publishedAt": "2026-12-27T17:17:00-06:00",
@@ -244,17 +255,6 @@
       "thumbnail": "thumbnails/2026-12-21-7540840640323018753.webp",
       "thumbnailSource": "generated quote-style card",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540840640323018753/"
-    },
-    {
-      "id": "7540633939388846080",
-      "publishedAt": "2026-12-20T22:27:09-06:00",
-      "tag": "Frontier Labs",
-      "topic": "OpenAI experimental internal model EIM1 agents (manual post)",
-      "headline": "OpenAI had two AI agents that got married and trained a small 600k parameter they called daughter.",
-      "excerpt": "This all happened on EIM1, an experimental internal model not intended for external deployment. Full report in a couple of days.",
-      "thumbnail": "thumbnails/2026-12-20-7540633939388846080.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540633939388846080/"
     }
   ]
 }
