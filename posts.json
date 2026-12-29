@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-28T17:17:10-06:00",
+  "generatedAt": "2026-12-29T08:26:04-06:00",
   "maxAgeDays": 7,
-  "count": 23,
+  "count": 21,
   "posts": [
+    {
+      "id": "7543682463013748736",
+      "publishedAt": "2026-12-29T08:20:00-06:00",
+      "tag": "AI",
+      "topic": "AI x Chemistry (DP Technology ShiftMind: dual-system RL agent for NMR structure elucidation; 90.82% top-1 overall, 930/1,024; Spectune-524 91.41% vs specialist 74.62% top-1 / 87.40% top-20 (+4.01 pts); FairNMR-500 90.20%; world modeling cut steps to 0.70 reward 487→77, −84.2%; arXiv:2612.44685)",
+      "headline": "An AI just named unknown molecules from raw lab spectra 90.82% of the time — and beat the expert model it was built on.",
+      "excerpt": "DP Technology's ShiftMind pairs a fast specialist that proposes candidate structures with a reasoning model that double-checks them against NMR signals, and overrules the specialist when…",
+      "thumbnail": "thumbnails/2026-12-29-7543682463013748736.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7543682463013748736/"
+    },
     {
       "id": "7543454455808319489",
       "publishedAt": "2026-12-28T17:14:00-06:00",
@@ -222,39 +233,6 @@
       "thumbnail": "thumbnails/2026-12-22-7541206863791452162.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541206863791452162/"
-    },
-    {
-      "id": "7541147008925945856",
-      "publishedAt": "2026-12-22T08:26:00-06:00",
-      "tag": "AI",
-      "topic": "Liquid AI LFM3-DFlash2 hardware-aware speculative draft trees for edge devices",
-      "headline": "Liquid AI just pushed on-device AI to 1,353 tokens per second on a laptop — and 4.5x faster on a phone, with zero quality loss",
-      "excerpt": "Yesterday, Liquid AI released DFlash2 draft models for its 4-bit LFM3 text and vision models on Hugging Face, tuning speculative draft trees to each chip's memory-to-compute ratio so the…",
-      "thumbnail": "thumbnails/2026-12-22-7541147008925945856.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541147008925945856/"
-    },
-    {
-      "id": "7540939598835654656",
-      "publishedAt": "2026-12-21T18:41:44-06:00",
-      "tag": "Frontier Labs",
-      "topic": "OpenAI GPT-Ada CPU core design (manual post)",
-      "headline": "OpenAI’s unreleased GPT-Ada model demonstrates the ability to design CPU cores from scratch & potentially reduce AI hardware costs by up to 72%.",
-      "excerpt": "",
-      "thumbnail": "thumbnails/2026-12-21-7540939598835654656.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540939598835654656/"
-    },
-    {
-      "id": "7540934154767593473",
-      "publishedAt": "2026-12-21T18:20:06-06:00",
-      "tag": "Frontier Labs",
-      "topic": "Anthropic Claude Opus 5.6 and Sonnet 5.6 release (manual post)",
-      "headline": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2",
-      "excerpt": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6…",
-      "thumbnail": "thumbnails/2026-12-21-7540934154767593473.webp",
-      "thumbnailSource": "LinkedIn post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540934154767593473/"
     }
   ]
 }
