@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-29T08:26:04-06:00",
+  "generatedAt": "2026-12-30T15:46:01-06:00",
   "maxAgeDays": 7,
-  "count": 21,
+  "count": 17,
   "posts": [
+    {
+      "id": "7544156335748206592",
+      "publishedAt": "2026-12-30T15:44:00-06:00",
+      "tag": "Frontier Labs",
+      "topic": "SpaceXAI/SpaceX Starmind (Elon Musk says SpaceX will probably move Starmind AI satellites to ~300 kW of solar power each, maybe 400 kW; current AI1 design 175 kW average / 250 kW peak compute, 75 m wingspan, Starlink laser links)",
+      "headline": "400 kW of solar power per satellite: SpaceX is already eyeing a bigger Starmind",
+      "excerpt": "Elon Musk said today that SpaceX will probably move its Starmind AI satellites to about 300 kW of solar power each, and maybe 400 kW, \"for reasons that will become obvious in a few weeks.\"…",
+      "thumbnail": "thumbnails/2026-12-30-7544156335748206592.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7544156335748206592/"
+    },
     {
       "id": "7543682463013748736",
       "publishedAt": "2026-12-29T08:20:00-06:00",
@@ -178,61 +189,6 @@
       "thumbnail": "thumbnails/2026-12-23-7541644641042026496.webp",
       "thumbnailSource": "generated quote-style card",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541644641042026496/"
-    },
-    {
-      "id": "7541569186548977665",
-      "publishedAt": "2026-12-23T12:24:00-06:00",
-      "tag": "AI",
-      "topic": "SIMON agentic self-improving humanoid motion synthesis as 50 Hz Python code (Stanford, UIUC & Amazon FAR, arXiv:2612.35514)",
-      "headline": "98.4% of 1,856 scenes solved — by a humanoid robot that was never trained to walk.",
-      "excerpt": "Researchers from Stanford, UIUC, and Amazon FAR just unveiled SIMON, a system where a frozen coding agent writes 50 Hz Python whole-body motion programs from scratch, tests them in physics…",
-      "thumbnail": "thumbnails/2026-12-23-7541569186548977665.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541569186548977665/"
-    },
-    {
-      "id": "7541509785427296257",
-      "publishedAt": "2026-12-23T08:28:13-06:00",
-      "tag": "Frontier Labs",
-      "topic": "SpaceX Starship Flight 16 historic first-ever double catch (both Super Heavy V3 Booster 23 at T+00:06:29 and Ship 43 at T+22:32:09 caught by Tower 2; 24 Starlink V3 satellites deployed)",
-      "headline": "Zero hardware discarded: SpaceX just caught BOTH halves of a 407-foot orbital rocket on the same mission",
-      "excerpt": "On Starship Flight 16, SpaceX achieved the first full recovery of an orbital launch system in spaceflight history. Both the Super Heavy V3 booster and the Starship upper stage returned to…",
-      "thumbnail": "thumbnails/2026-12-23-7541509785427296257.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541509785427296257/"
-    },
-    {
-      "id": "7541282864617656320",
-      "publishedAt": "2026-12-22T17:25:42-06:00",
-      "tag": "AI",
-      "topic": "Waymo 2026 Year in Review (5 to 15 U.S. cities, 925,000+ weekly rides, 7M+ weekly miles, 420M+ lifetime miles)",
-      "headline": "Waymo just went from 5 cities to 15 in a single year — and last week its robotaxis gave more than 925,000 rides",
-      "excerpt": "Today, Waymo published its 2026 year in review, and the scale-up is striking. Fully autonomous rides are no longer a pilot in a handful of metros; they're becoming an everyday way to get…",
-      "thumbnail": "thumbnails/2026-12-22-7541282864617656320.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541282864617656320/"
-    },
-    {
-      "id": "7541206891658502144",
-      "publishedAt": "2026-12-22T12:24:00-06:00",
-      "tag": "AI",
-      "topic": "Figure AI 'The Loop' 400-robot fleet-scale real-world reinforcement learning facility",
-      "headline": "400 humanoid robots are washing dishes under one roof — and every 5 minutes, all 400 learn from each other's mistakes",
-      "excerpt": "Today, Figure unveiled The Loop, the largest research facility of its kind dedicated to real-world reinforcement learning at fleet scale. Instead of training one robot at a time in…",
-      "thumbnail": "thumbnails/2026-12-22-7541206891658502144.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541206891658502144/"
-    },
-    {
-      "id": "7541206863791452162",
-      "publishedAt": "2026-12-22T12:23:45-06:00",
-      "tag": "Superintelligence",
-      "topic": "Elon Musk at Davos 2026: AI smarter than any human by end of year, superintelligence within 5 years",
-      "headline": "Elon Musk says AI could be smarter than any human by the end of this year, and smarter than all of humanity within 5 years",
-      "excerpt": "Speaking at Davos 2026, Musk summed up the moment: \"We are in the most interesting time in history.\" His parting advice to Davos: it is better to err on the side of being an optimist and…",
-      "thumbnail": "thumbnails/2026-12-22-7541206863791452162.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541206863791452162/"
     }
   ]
 }
