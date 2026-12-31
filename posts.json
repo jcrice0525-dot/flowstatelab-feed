@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-30T15:46:01-06:00",
+  "generatedAt": "2026-12-31T08:30:42-06:00",
   "maxAgeDays": 7,
-  "count": 17,
+  "count": 16,
   "posts": [
+    {
+      "id": "7544408845100711936",
+      "publishedAt": "2026-12-31T08:27:00-06:00",
+      "tag": "AI",
+      "topic": "AI Voice (Alibaba Qwen-Audio-4: Live, ASR and TTS models; ASR 1.58% word error rate, #1 on Artificial Analysis AA-WER Index, down from 3.94% for Qwen3 ASR Flash; 153 ASR languages, 138 TTS languages)",
+      "headline": "1.58% word error rate: Alibaba's new AI takes first place on a major speech-to-text leaderboard",
+      "excerpt": "Alibaba's Qwen team just released Qwen-Audio-4, three models that transcribe speech, generate speech and hold live conversations. The live model can listen and speak at the same time while…",
+      "thumbnail": "thumbnails/2026-12-31-7544408845100711936.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7544408845100711936/"
+    },
     {
       "id": "7544156335748206592",
       "publishedAt": "2026-12-30T15:44:00-06:00",
@@ -167,28 +178,6 @@
       "thumbnail": "thumbnails/2026-12-24-7541930222653284352.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541930222653284352/"
-    },
-    {
-      "id": "7541871035617304576",
-      "publishedAt": "2026-12-24T08:23:20-06:00",
-      "tag": "Frontier Labs",
-      "topic": "NVIDIA Nemotron-Labs Dory2.0 4B looped language model (AIME25 74.8→94.6, SWE-bench Verified 47.1→65.5, 44% fewer output tokens at 4 loops)",
-      "headline": "A 4-billion-parameter AI model just beat a 35B rival on math — without adding a single parameter.",
-      "excerpt": "NVIDIA just open-sourced Dory2.0 4B, a \"looped\" language model that runs its shared 24-layer middle block 1 to 4 times per token to think deeper before answering. One checkpoint scales from…",
-      "thumbnail": "thumbnails/2026-12-24-7541871035617304576.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7541871035617304576/"
-    },
-    {
-      "id": "7541644641042026496",
-      "publishedAt": "2026-12-23T17:24:00-06:00",
-      "tag": "Quantum",
-      "topic": "AI x Quantum Computing (Cornell University Neutral Atom Compiler Agent / NACA, arXiv:2612.37364)",
-      "headline": "An AI trained at Cornell just learned to choreograph individual atoms — beating a standard quantum compiler by 23% at 81 qubits.",
-      "excerpt": "Neutral-atom quantum computers hold single atoms in beams of light and shuttle them around to run gates, where every extra move adds error. Cornell physicists built the Neutral Atom…",
-      "thumbnail": "thumbnails/2026-12-23-7541644641042026496.webp",
-      "thumbnailSource": "generated quote-style card",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541644641042026496/"
     }
   ]
 }
