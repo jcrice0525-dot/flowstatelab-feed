@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2027-01-01T08:28:59-06:00",
+  "generatedAt": "2027-01-01T17:20:20-06:00",
   "maxAgeDays": 7,
-  "count": 15,
+  "count": 14,
   "posts": [
+    {
+      "id": "7544904680552910848",
+      "publishedAt": "2027-01-01T17:17:00-06:00",
+      "tag": "Frontier Labs",
+      "topic": "SpaceXAI/Grok (Grok 5 beta expanding from 1,000 to 10,000 users; bug fixes many times per day; better game graphics and sound later this week; builder demos shared by Musk: live-streamed browser game at 300+ fps, from-scratch 3D engine with ~450,000 trees at 120+ fps)",
+      "headline": "10× more users: the Grok 5 beta is expanding from 1,000 to 10,000",
+      "excerpt": "Elon Musk announced today that SpaceXAI is widening access to Grok 5, one day after launch. Bug fixes are landing many times per day, and better game graphics and sound are due later this…",
+      "thumbnail": "thumbnails/2027-01-01-7544904680552910848.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544904680552910848/"
+    },
     {
       "id": "7544769614602354688",
       "publishedAt": "2027-01-01T08:20:00-06:00",
@@ -145,28 +156,6 @@
       "thumbnail": "thumbnails/2026-12-26-7542594456026427392.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542594456026427392/"
-    },
-    {
-      "id": "7542368069994676224",
-      "publishedAt": "2026-12-25T17:18:47-06:00",
-      "tag": "AI",
-      "topic": "RSIBench recursive self-improvement harness benchmark (all 7 frontier models post positive held-out lift, +3.75 pp mean, Claude Opus 5 +8.33 pp, execution-module edits +8.14 pp vs +1.87 pp prompt-only, arXiv:2612.41450)",
-      "headline": "7 frontier AI models just rewrote their own code harnesses — and every single one beat itself on unseen tasks with frozen weights",
-      "excerpt": "Researchers from UBC, Vector Institute, Waterloo, Carnegie Mellon, and Google just released RSIBench, testing whether agents can recursively improve their own open-source Pi scaffolding…",
-      "thumbnail": "thumbnails/2026-12-25-7542368069994676224.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7542368069994676224/"
-    },
-    {
-      "id": "7542293944194289664",
-      "publishedAt": "2026-12-25T12:24:17-06:00",
-      "tag": "Quantum",
-      "topic": "Quantum Computing (IBM Silicon Spin Qubit Team at HRL Laboratories: 3 QEC codes on 1 silicon chip & sub-ppm 8.7e-7 repetition code, arXiv:2612.31343)",
-      "headline": "Less than 1 error per million rounds — and 3 different quantum error-correction codes running on a single silicon chip",
-      "excerpt": "Most quantum processors are hard-wired for one error-correction code. In a new preprint, the IBM Silicon Spin Qubit Team at HRL Laboratories used a 54-dot silicon chip (up to 18…",
-      "thumbnail": "thumbnails/2026-12-25-7542293944194289664.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542293944194289664/"
     }
   ]
 }
