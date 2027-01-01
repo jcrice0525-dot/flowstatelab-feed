@@ -1,77 +1,77 @@
 {
-  "asOf": "2026-12-31T19:28:29-06:00",
+  "asOf": "2027-01-01T14:37:23-06:00",
   "cryptoSource": "CoinGecko /coins/markets, top 10 by 24h trading volume",
   "stocksSource": "Yahoo Finance most-actives screener (top 10 US stocks by day volume); change vs previous close",
   "crypto": [
     {
       "symbol": "USDT",
       "name": "Tether",
-      "price": 0.999067,
-      "changePct": -0.02,
-      "volumeUsd": 39735163769
+      "price": 0.999269,
+      "changePct": 0.03,
+      "volumeUsd": 23316520763
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49162.0,
-      "changePct": -4.48,
-      "volumeUsd": 27093725497
+      "price": 48893.0,
+      "changePct": -0.73,
+      "volumeUsd": 15780789027
     },
     {
       "symbol": "USDC",
       "name": "USDC",
-      "price": 0.999721,
-      "changePct": 0.01,
-      "volumeUsd": 12277225859
+      "price": 0.999824,
+      "changePct": 0.02,
+      "volumeUsd": 6491176534
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1589.77,
-      "changePct": -3.89,
-      "volumeUsd": 8888086021
+      "price": 1606.4,
+      "changePct": 1.21,
+      "volumeUsd": 5369780331
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.6,
-      "changePct": -3.57,
-      "volumeUsd": 2880121588
+      "price": 60.46,
+      "changePct": 1.76,
+      "volumeUsd": 1396175409
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.738145,
-      "changePct": -4.89,
-      "volumeUsd": 1181639411
+      "price": 0.747534,
+      "changePct": 1.09,
+      "volumeUsd": 662113606
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
-      "price": 987.64,
-      "changePct": -1.38,
-      "volumeUsd": 1106542836
+      "price": 1024.38,
+      "changePct": -0.48,
+      "volumeUsd": 660797990
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 69.68,
-      "changePct": 1.84,
-      "volumeUsd": 957326451
-    },
-    {
-      "symbol": "BNB",
-      "name": "BNB",
-      "price": 462.34,
-      "changePct": -2.48,
-      "volumeUsd": 571957391
+      "price": 72.59,
+      "changePct": 2.37,
+      "volumeUsd": 570430118
     },
     {
       "symbol": "NEAR",
       "name": "NEAR Protocol",
-      "price": 2.48,
-      "changePct": -5.73,
-      "volumeUsd": 511645032
+      "price": 2.67,
+      "changePct": 6.03,
+      "volumeUsd": 451727843
+    },
+    {
+      "symbol": "BNB",
+      "name": "BNB",
+      "price": 462.39,
+      "changePct": 0.46,
+      "volumeUsd": 402384464
     }
   ],
   "stocks": [
@@ -81,15 +81,15 @@
       "price": 134.85,
       "changePct": -1.33,
       "volume": 139787428,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "ANT",
-      "name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
       "price": 144.7,
       "changePct": -5.65,
       "volume": 107293657,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "IONQ",
@@ -97,7 +97,7 @@
       "price": 32.49,
       "changePct": -4.22,
       "volume": 101440819,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "SNDK",
@@ -105,7 +105,7 @@
       "price": 83.77,
       "changePct": -2.08,
       "volume": 68688460,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "IREN",
@@ -113,7 +113,7 @@
       "price": 12.63,
       "changePct": -3.14,
       "volume": 57321122,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "INTC",
@@ -121,7 +121,7 @@
       "price": 55.52,
       "changePct": -1.86,
       "volume": 57295094,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "SPCX",
@@ -129,7 +129,7 @@
       "price": 152.34,
       "changePct": 0.89,
       "volume": 55290149,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "GRAB",
@@ -137,7 +137,7 @@
       "price": 2.66,
       "changePct": 1.92,
       "volume": 53995816,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "USAR",
@@ -145,7 +145,7 @@
       "price": 6.45,
       "changePct": -2.71,
       "volume": 52290716,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     },
     {
       "symbol": "SOFI",
@@ -153,7 +153,7 @@
       "price": 12.65,
       "changePct": -0.39,
       "volume": 46358192,
-      "marketState": "POSTPOST"
+      "marketState": "CLOSED"
     }
   ]
 }
