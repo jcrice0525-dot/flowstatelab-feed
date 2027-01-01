@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-31T08:30:42-06:00",
+  "generatedAt": "2026-12-31T18:55:34-06:00",
   "maxAgeDays": 7,
-  "count": 16,
+  "count": 15,
   "posts": [
+    {
+      "id": "7544565742298587136",
+      "publishedAt": "2026-12-31T18:50:00-06:00",
+      "tag": "Frontier Labs",
+      "topic": "SpaceXAI/Grok (Grok 5 release: Artificial Analysis Intelligence Index 60, +25 vs Grok 4.7; #1 AA-Briefcase 1,822 Elo vs 1,628; Terminal-Bench-Science 13%→79%, Terminal-Bench 4.1 25%→68%; 52–89% lower cost per task; 6% hallucination on AA-Omniscience; 500K context; Musk: training started Dec 12)",
+      "headline": "60 on the Artificial Analysis Intelligence Index: Grok 5 just jumped 25 points past Grok 4.7",
+      "excerpt": "SpaceXAI released Grok 5 today, and independent benchmarker Artificial Analysis puts it in line with Gemini 4 Neon. Elon Musk says it only started training on Dec 12.",
+      "thumbnail": "thumbnails/2026-12-31-7544565742298587136.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7544565742298587136/"
+    },
     {
       "id": "7544408845100711936",
       "publishedAt": "2026-12-31T08:27:00-06:00",
@@ -156,28 +167,6 @@
       "thumbnail": "thumbnails/2026-12-25-7542232720316395520.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542232720316395520/"
-    },
-    {
-      "id": "7542006286045868032",
-      "publishedAt": "2026-12-24T17:21:00-06:00",
-      "tag": "Frontier Labs",
-      "topic": "xAI promotes 1.8T looped model to Grok 4.8 (in RL, beta post-Christmas) and starts training 3.6T looped model on Christmas Eve (~20 days, teacher & RL evaluator)",
-      "headline": "xAI just promoted a 1.8T looped model to Grok 4.8 — and kicked off training on a 3.6T looped model on Christmas Eve",
-      "excerpt": "In a Christmas Eve update, Elon Musk confirmed xAI is swapping out its 1.7T unlooped model for the 1.8T looped architecture after it far outperformed the unlooped run.",
-      "thumbnail": "thumbnails/2026-12-24-7542006286045868032.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542006286045868032/"
-    },
-    {
-      "id": "7541930222653284352",
-      "publishedAt": "2026-12-24T12:19:19-06:00",
-      "tag": "AI",
-      "topic": "Artificial Analysis x Hillclimb DeepRSI v1.1 48-hour autonomous ML research benchmark (Claude Opus 5.6 1,987 Elo at $150/task, GPT-6.3 Astra 1,794 Elo, all 11 models still gaining in final 12 hrs)",
-      "headline": "AI agents just ran 48-HOUR autonomous ML research marathons — and were STILL getting smarter in hour 48.",
-      "excerpt": "Today, Artificial Analysis and Hillclimb launched DeepRSI v1.1, a benchmark testing 11 frontier models on 13 active, real-world machine-learning research problems — from GPU speedups to…",
-      "thumbnail": "thumbnails/2026-12-24-7541930222653284352.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7541930222653284352/"
     }
   ]
 }
