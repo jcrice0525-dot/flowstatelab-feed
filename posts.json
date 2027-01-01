@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-31T18:55:34-06:00",
+  "generatedAt": "2027-01-01T08:28:59-06:00",
   "maxAgeDays": 7,
   "count": 15,
   "posts": [
+    {
+      "id": "7544769614602354688",
+      "publishedAt": "2027-01-01T08:20:00-06:00",
+      "tag": "AI",
+      "topic": "Open-Weight AI (River AI River-1-Base: 2.66T total / 52.8B active open-weight MoE, 50.4x sparsity, 1,536 experts/layer, 1M context; built by team of 4 in ~60 days; 57.3% MFU on 2,304 GB300s; 15.42T tokens; ~$7.5M / ~1.38M GPU-hours)",
+      "headline": "A team of 4 just built a 2.66-trillion-parameter open model in about 60 days",
+      "excerpt": "River AI, the startup led by xAI co-founder Igor Babuschkin, released River-1-Base on Dec 31 with fully open weights and a native 1M-token context. Four people, two months, one of the…",
+      "thumbnail": "thumbnails/2027-01-01-7544769614602354688.webp",
+      "thumbnailSource": "original post image",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544769614602354688/"
+    },
     {
       "id": "7544565742298587136",
       "publishedAt": "2026-12-31T18:50:00-06:00",
@@ -156,17 +167,6 @@
       "thumbnail": "thumbnails/2026-12-25-7542293944194289664.webp",
       "thumbnailSource": "original post image",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542293944194289664/"
-    },
-    {
-      "id": "7542232720316395520",
-      "publishedAt": "2026-12-25T08:21:57-06:00",
-      "tag": "AI",
-      "topic": "MBZUAI Looped Weight-Space Programming (LLM-written 928–19,936-weight transformers hit 100% on 9 reasoning benchmarks with zero training, arXiv:2612.41432)",
-      "headline": "A 928-weight transformer hand-written by an AI just hit 100% on 9 reasoning benchmarks — with zero training",
-      "excerpt": "Researchers at MBZUAI skipped gradient descent entirely in a new paper called Looped Weight-Space Programming. Instead of training a small model, they asked Claude Opus 5.5 to write one…",
-      "thumbnail": "thumbnails/2026-12-25-7542232720316395520.webp",
-      "thumbnailSource": "original post image",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542232720316395520/"
     }
   ]
 }
