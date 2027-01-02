@@ -1,77 +1,77 @@
 {
-  "asOf": "2027-01-01T14:37:23-06:00",
+  "asOf": "2027-01-01T19:36:56-06:00",
   "cryptoSource": "CoinGecko /coins/markets, top 10 by 24h trading volume",
   "stocksSource": "Yahoo Finance most-actives screener (top 10 US stocks by day volume); change vs previous close",
   "crypto": [
     {
       "symbol": "USDT",
       "name": "Tether",
-      "price": 0.999269,
-      "changePct": 0.03,
-      "volumeUsd": 23316520763
+      "price": 0.999156,
+      "changePct": 0.01,
+      "volumeUsd": 28674814825
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48893.0,
-      "changePct": -0.73,
-      "volumeUsd": 15780789027
+      "price": 47135.0,
+      "changePct": -4.11,
+      "volumeUsd": 19903725366
     },
     {
       "symbol": "USDC",
       "name": "USDC",
-      "price": 0.999824,
-      "changePct": 0.02,
-      "volumeUsd": 6491176534
+      "price": 0.999691,
+      "changePct": -0.01,
+      "volumeUsd": 7641180485
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1606.4,
-      "changePct": 1.21,
-      "volumeUsd": 5369780331
+      "price": 1547.48,
+      "changePct": -2.64,
+      "volumeUsd": 6937370900
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.46,
-      "changePct": 1.76,
-      "volumeUsd": 1396175409
+      "price": 58.08,
+      "changePct": -2.52,
+      "volumeUsd": 1838159623
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.747534,
-      "changePct": 1.09,
-      "volumeUsd": 662113606
+      "price": 0.720773,
+      "changePct": -2.39,
+      "volumeUsd": 845667588
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
-      "price": 1024.38,
-      "changePct": -0.48,
-      "volumeUsd": 660797990
+      "price": 983.4,
+      "changePct": -0.64,
+      "volumeUsd": 634144060
     },
     {
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 72.59,
-      "changePct": 2.37,
-      "volumeUsd": 570430118
+      "price": 69.48,
+      "changePct": -0.42,
+      "volumeUsd": 631574560
     },
     {
       "symbol": "NEAR",
       "name": "NEAR Protocol",
-      "price": 2.67,
-      "changePct": 6.03,
-      "volumeUsd": 451727843
+      "price": 2.58,
+      "changePct": 3.77,
+      "volumeUsd": 502749333
     },
     {
       "symbol": "BNB",
       "name": "BNB",
-      "price": 462.39,
-      "changePct": 0.46,
-      "volumeUsd": 402384464
+      "price": 447.68,
+      "changePct": -3.15,
+      "volumeUsd": 467798724
     }
   ],
   "stocks": [
